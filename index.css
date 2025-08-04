@@ -1,0 +1,53 @@
+body{
+    background-image: url("./image/plain-dirty-grunge-background.jpg");
+}
+
+h1{
+    font-size: 8rem;
+    color: rgb(12, 105, 151);
+    font-family: "Arvo", cursive;
+    text-shadow: 3px 0 #ca769c;
+    text-align: center;
+}
+
+input{
+    text-align: center;
+    width: 200px;
+    height: 50px;
+    
+
+
+}
+
+.a{
+    align-items: center;
+    justify-content: center;
+    font-display: 10px;
+}
+
+.cal{
+    background-color: rgb(160, 116, 116);
+    align-items: center;
+    margin: auto;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(167, 78, 78, 0.2);
+    width: 700px;
+    height: 500px;
+    text-align: center;
+    font-size: 1rem;
+    background-image: url("./image/925d328ec27ed2db2a0cd211ac90bfd0.jpg");
+    background-size: cover;
+
+
+}
+.btn{
+    width: 90%;
+    padding: 20px;
+    margin: 20px 0;
+    font-size: 16px;
+    border: 1px solid #c2a5a5;
+    border-radius: 9px;
+    
+}
+
